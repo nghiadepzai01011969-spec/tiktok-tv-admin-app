@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TikTok TV Admin</string>
+    <string name="retry">Thử lại</string>
+    <string name="error_offline_title">Không có kết nối mạng</string>
+    <string name="error_load_title">Không thể tải trang quản trị</string>
+    <string name="error_network_detail">Vui lòng kiểm tra Wi-Fi hoặc dữ liệu di động rồi nhấn Thử lại.</string>
+    <string name="error_http_detail">Máy chủ trả về lỗi HTTP %1$d. Vui lòng thử lại sau giây lát.</string>
+    <string name="error_ssl_title">Lỗi chứng chỉ bảo mật</string>
+    <string name="error_ssl_detail">Không thể xác minh kết nối HTTPS an toàn. Vui lòng kiểm tra ngày giờ thiết bị.</string>
+    <string name="error_open_external">Không tìm thấy ứng dụng để mở liên kết này.</string>
+    <string name="back_again_to_exit">Nhấn Back lần nữa để thoát</string>
+</resources>

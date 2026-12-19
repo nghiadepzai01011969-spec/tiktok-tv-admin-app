@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0a0a0d</color>
+    <color name="surface_dark">#16161d</color>
+    <color name="accent_pink">#fe2c55</color>
+    <color name="accent_pink_pressed">#d91e45</color>
+    <color name="accent_cyan">#25f4ee</color>
+    <color name="text_primary">#ffffff</color>
+    <color name="text_secondary">#9aa0a6</color>
+</resources>
